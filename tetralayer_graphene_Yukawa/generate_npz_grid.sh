@@ -1,5 +1,5 @@
 #!/bin/bash
-# Script to generate .npz files for a grid of U and dd values with eps=4
+# Script to generate .npz files for a grid of U and eps
 
 
 PYTHON=python  # Change to your python path if needed
