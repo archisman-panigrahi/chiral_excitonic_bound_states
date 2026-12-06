@@ -1,3 +1,7 @@
+## Codes for "Valley polarization of chiral excitonic bound states induced by band geometry"
+
+Authors: [Archisman Panigrahi](https://orcid.org/0000-0003-2619-431X) and [Daniel Kaplan](https://orcid.org/0000-0002-3957-0030).
+
 This repository contains all files needed to reproduce the results of "Valley polarization of chiral excitonic bound states induced by band geometry", Phys. Rev. B. https://doi.org/10.1103/186y-4wv2.
 When using, altering or incorporating the code in your own work, please cite this paper.
 
